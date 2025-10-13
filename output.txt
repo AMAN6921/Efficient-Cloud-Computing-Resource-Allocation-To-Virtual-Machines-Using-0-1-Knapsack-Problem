@@ -1,0 +1,2 @@
+Maximum Total Value: 100
+Selected Tasks (0-based indices): 2 1 
