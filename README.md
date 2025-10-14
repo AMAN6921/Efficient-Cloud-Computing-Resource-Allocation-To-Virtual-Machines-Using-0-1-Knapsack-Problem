@@ -1,2 +1,1 @@
-# daa-project
-.
+# DAA-Project.
